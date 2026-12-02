@@ -1,0 +1,6 @@
+table,check,passed,detail,run_at
+silver_load,no_duplicate_hours,True,78144 rows,2026-12-02 08:18:12.491505
+silver_load,no_missing_hours,True,"expected 78144, found 78144",2026-12-02 08:18:12.491505
+silver_load,total_mw_in_range,True,"0 rows outside 0 to 120,000 MW",2026-12-02 08:18:12.491505
+silver_weather,nine_cities,True,cities present,2026-12-02 08:18:15.508810
+silver_weather,no_null_weather,True,0 rows with missing values,2026-12-02 08:18:15.508810

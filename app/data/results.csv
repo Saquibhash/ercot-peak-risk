@@ -1,0 +1,13 @@
+approach,alert_days_per_month,peaks_caught,months
+Forecast-temperature rule,1,8,24
+Gradient boosting model,1,8,24
+Forecast-temperature rule,2,12,24
+Gradient boosting model,2,12,24
+Forecast-temperature rule,3,17,24
+Gradient boosting model,3,14,24
+Forecast-temperature rule,4,18,24
+Gradient boosting model,4,16,24
+Forecast-temperature rule,5,18,24
+Gradient boosting model,5,16,24
+Forecast-temperature rule,7,20,24
+Gradient boosting model,7,18,24

@@ -19,7 +19,7 @@ def fetch_load(start, end, size=5000):
     return pd.concat(frames, ignore_index=True)
 
 if __name__ == "__main__":
-    df = fetch_load("2025-06-01", "2025-09-30")
+    df = fetch_load("2023-12-11", "2026-11-30")
     print(df.shape, df.operatingDay.min(), df.operatingDay.max())
     os.makedirs("data/raw/load", exist_ok=True)
-    df.to_csv("data/raw/load/api_2025_summer.csv", index=False)
+    df.to_csv("data/raw/load/api_2023_2026.csv", index=False)
